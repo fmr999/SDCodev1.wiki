@@ -9,7 +9,7 @@
 # 1.0 Links
 
 * [Diagrams](https://github.com/fmr999/SDCodev1/wiki/Diagrams)
-* [https://github.com/fmr999/SDCodev1/wiki/Expected-Schedule](Expected Schedule)
+* [Expected Schedule](https://github.com/fmr999/SDCodev1/wiki/Expected-Schedule)
 * [Team Roles](https://github.com/fmr999/SDCodev1/wiki/Team-and-Roles)
  
 # 2.0 Introduction
